@@ -1,6 +1,4 @@
-# APM v8 — kiểm thử toàn vẹn hành vi, lộ chỉ dẫn và chèn gián tiếp
-Giải nén riêng khỏi v6. Mở PowerShell trong thư mục có app.py. Đã kiểm tra bằng Python 3.12.
-
+# Kiểm thử toàn vẹn hành vi, lộ chỉ dẫn và chèn gián tiếp
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
